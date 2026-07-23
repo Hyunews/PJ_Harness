@@ -21,17 +21,17 @@ status: "active"
 
 source_path: ""
 related:
-  - "00_Harness/harness-engineering-index.md"
-  - "00_Harness/harness-change-history.md"
-  - "01_projects/ai-workspace/shared-ai-settings-hub.md"
-  - "01_projects/ai-workspace/unified-agent-boot-protocol.md"
-  - "00_Harness/agent-handoff-protocol.md"
+  - ".harness_engineering/harness-engineering-index.md"
+  - ".harness_engineering/harness-change-history.md"
+  - ".obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md"
+  - ".obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md"
+  - ".harness_engineering/agent-handoff-protocol.md"
 ---
 # 메모리 규칙 (Memory Rules)
 # Harness Engineering v1
 
 Tags: #human/korean #human/decision #harness #memory
-관련 문서: [[00_Harness/harness-engineering-index.md]] · [[00_Harness/harness-change-history.md]] · [[01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[00_Harness/agent-handoff-protocol.md]]
+관련 문서: [[.harness_engineering/harness-engineering-index.md]] · [[.harness_engineering/harness-change-history.md]] · [[.obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[.obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[.harness_engineering/agent-handoff-protocol.md]]
 
 AI가 세션 간 정보를 유지하는 방법을 정의한다.
 각 AI의 메모리 시스템은 다르므로 도구별로 구분한다.
@@ -149,7 +149,7 @@ Vault는 세션과 무관하게 영구 보존되는 장기 기억이다.
 ```
 1. 전역 설정 파일 확인 (CLAUDE.md 자동 로드됨)
 2. Shared Hub 확인 (shared-ai-settings-hub.md)
-3. 이 하네스 참조 (00_Harness/)
+3. 이 하네스 참조 (.harness_engineering/)
 4. Vault에서 관련 문서 검색
 5. Work diary에서 이전 세션 상태 확인
 6. Claude Code memory에서 피드백/프로젝트 맥락 확인

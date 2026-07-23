@@ -21,15 +21,15 @@ tool: "claude"
 status: "active"
 source_path: ""
 related:
-  - "00_Harness/harness-engineering-index.md"
-  - "00_Harness/agent-role-definitions.md"
-  - "00_Harness/task-execution-protocol.md"
+  - ".harness_engineering/harness-engineering-index.md"
+  - ".harness_engineering/agent-role-definitions.md"
+  - ".harness_engineering/task-execution-protocol.md"
 ---
 # 세션 연속성 프로토콜 (Session Continuity Protocol)
 # Harness Engineering v1
 
 Tags: #human/korean #human/decision #harness #memory #handoff
-관련 문서: [[00_Harness/harness-engineering-index.md]] · [[00_Harness/agent-role-definitions.md]] · [[00_Harness/task-execution-protocol.md]]
+관련 문서: [[.harness_engineering/harness-engineering-index.md]] · [[.harness_engineering/agent-role-definitions.md]] · [[.harness_engineering/task-execution-protocol.md]]
 
 세션 간 정보를 유지하고 AI 간 작업을 인수인계하는 방법을 정의한다.
 

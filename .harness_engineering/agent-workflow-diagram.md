@@ -19,18 +19,18 @@ tool: "claude"
 status: "active"
 source_path: ""
 related:
-  - "00_Harness/harness-engineering-index.md"
-  - "00_Harness/harness-change-history.md"
-  - "01_projects/ai-workspace/shared-ai-settings-hub.md"
-  - "01_projects/ai-workspace/unified-agent-boot-protocol.md"
-  - "00_Harness/task-execution-protocol.md"
-  - "00_Harness/session-continuity-protocol.md"
+  - ".harness_engineering/harness-engineering-index.md"
+  - ".harness_engineering/harness-change-history.md"
+  - ".obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md"
+  - ".obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md"
+  - ".harness_engineering/task-execution-protocol.md"
+  - ".harness_engineering/session-continuity-protocol.md"
 ---
 # 워크플로우 다이어그램 (Workflow Diagram)
 # Harness Engineering v1
 
 Tags: #human/korean #harness #workflow
-관련 문서: [[00_Harness/harness-engineering-index.md]] · [[00_Harness/harness-change-history.md]] · [[01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[00_Harness/task-execution-protocol.md]]
+관련 문서: [[.harness_engineering/harness-engineering-index.md]] · [[.harness_engineering/harness-change-history.md]] · [[.obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[.obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[.harness_engineering/task-execution-protocol.md]]
 
 AI 에이전트의 주요 작업 흐름을 다이어그램으로 표현한다.
 
@@ -57,7 +57,7 @@ AI 에이전트의 주요 작업 흐름을 다이어그램으로 표현한다.
                             │
                             ▼
                     ┌───────────────┐
-                    │  하네스 참조   │  ← 00_Harness/ (필요 파일)
+                    │  하네스 참조   │  ← .harness_engineering/ (필요 파일)
                     └───────┬───────┘
                             │
                             ▼
@@ -232,7 +232,7 @@ AI 에이전트의 주요 작업 흐름을 다이어그램으로 표현한다.
 00_inbox/ (미분류)
     │
     ▼ 분류
-01_projects/<project>/
+.obsidian/01_projects/<project>/
     │
     ▼ 완료
 99_archive/

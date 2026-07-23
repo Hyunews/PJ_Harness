@@ -20,24 +20,24 @@ tool: "codex"
 status: "active"
 source_path: ""
 related:
-  - "00_Harness/harness-engineering-index.md"
-  - "00_Harness/file-operations-rules.md"
+  - ".harness_engineering/harness-engineering-index.md"
+  - ".harness_engineering/file-operations-rules.md"
 ---
 
 # Harness Change History
 
 Tags: #human/korean #human/decision #harness #changelog
-관련 문서: [[00_Harness/harness-engineering-index.md]] · [[00_Harness/file-operations-rules.md]]
+관련 문서: [[.harness_engineering/harness-engineering-index.md]] · [[.harness_engineering/file-operations-rules.md]]
 
 ## TL;DR
 
-이 문서는 `00_Harness` 규칙 자체의 변경 이력을 기록한다. 세부 작업 로그는 각 AI work diary에 남기고, 하네스 규칙의 구조·정책 변경만 이 문서에 요약한다.
+이 문서는 `.harness_engineering` 규칙 자체의 변경 이력을 기록한다. 세부 작업 로그는 각 AI work diary에 남기고, 하네스 규칙의 구조·정책 변경만 이 문서에 요약한다.
 
 
 ## 2026-05-29 하네스 엔지니어링 v1 생성
 
 - 생성 주체: Claude
-- 생성 위치: `D:\ObsidianVault\00_Harness`
+- 생성 위치: `D:\ObsidianVault\.harness_engineering`
 - 생성 범위: 15개 운영 규칙 문서
 - 목적: Claude, Gemini, Codex가 동일한 Vault 운영 기준을 참조하도록 분리된 하네스 구성
 
@@ -57,7 +57,7 @@ Tags: #human/korean #human/decision #harness #changelog
 
 - 실행 주체: Codex
 - 변경 범위:
-  - `00_Harness` 로컬과 Google Drive `obsidian_remote_sync`의 하네스 파일을 표준 파일명 17개로 통일
+  - `.harness_engineering` 로컬과 Google Drive `obsidian_remote_sync`의 하네스 파일을 표준 파일명 17개로 통일
   - 하네스 문서 17개에 frontmatter `tags`, 본문 `Tags:`, 본문 `관련 문서:` wiki-link 추가
   - 파일 운영 규칙의 Markdown 파일명 규칙을 `descriptive-title.md` 표준으로 정정
   - Google Drive watcher 기반 Markdown 미러 정책과 충돌 보존 기준을 파일 운영 규칙에 반영
@@ -68,10 +68,10 @@ Tags: #human/korean #human/decision #harness #changelog
   - `D:\Projects\obsidian-vault-backups\harness-step1-standardize-20260530-015754`
   - `D:\Projects\obsidian-vault-backups\work-diary-standardize-20260530-021816`
 - 검증:
-  - `00_Harness` 로컬/Drive 모두 표준 파일명 17개, 비표준 파일 0개
+  - `.harness_engineering` 로컬/Drive 모두 표준 파일명 17개, 비표준 파일 0개
   - 하네스 frontmatter 필수 필드 누락 0건, 본문 human tag 누락 0건, 본문 wiki-link 누락 0건
-  - SQLite RAG 인덱스에서 `00_Harness/%`는 Obsidian 17개, Drive mirror 17개
-  - `공통 AI 설정 허브` 검색 1위: `01_projects/ai-workspace/shared-ai-settings-hub.md`
+  - SQLite RAG 인덱스에서 `.harness_engineering/%`는 Obsidian 17개, Drive mirror 17개
+  - `공통 AI 설정 허브` 검색 1위: `.obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md`
   - 브라우저 UI Search/Health/Clear/Reindex 및 `/docs` smoke 통과, console/page error 0건
 
 ## 2026-05-30 날짜 없는 Markdown 파일명 기준 정정
@@ -94,7 +94,7 @@ Tags: #human/korean #human/decision #harness #changelog
   - Google Drive 활성 mirror 날짜 prefix Markdown 파일 0개
   - 주요 전역 설정/하네스/ai-workspace 문서에서 옛 날짜 prefix 규칙 잔존 0건
   - SQLite RAG `documents.relative_path` 날짜 prefix row 0건
-  - `공통 AI 설정 허브` RAG 검색 1위: `01_projects/ai-workspace/shared-ai-settings-hub.md`
+  - `공통 AI 설정 허브` RAG 검색 1위: `.obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md`
 - 보존:
   - `99_archive`와 `_sync_conflicts`는 과거 기록과 충돌 보존 영역이므로 활성 규칙 검증 대상에서 제외한다.
 
@@ -113,7 +113,7 @@ Tags: #human/korean #human/decision #harness #changelog
   - `agent-workflow-diagram.md`: Section 4 Sample-Project 전용 워크플로우 → 일반 멀티 AI 개발 워크플로우로 전환
   - `agent-security-policy.md`: Section 6 Sample-Project 의료 보안 → 일반 의료 프로젝트 보안으로 범위 조정
 - 결과: 17개 파일 → 14개 파일
-- 검증: `00_Harness/` 파일 목록 정상 (14개 확인)
+- 검증: `.harness_engineering/` 파일 목록 정상 (14개 확인)
 
 ## 2026-06-05 Drive Viewer 산출물 정책 추가
 
@@ -125,9 +125,9 @@ Tags: #human/korean #human/decision #harness #changelog
   - 프로젝트 종속 파일은 원본을 보존하고 필요 시 Drive Viewer Hub에 복사본 또는 링크만 둔다.
   - 소속이 불명확한 파일은 `[확인필요]`로 분류한다.
 - 변경 범위:
-  - `00_Harness/file-operations-rules.md`
-  - `01_projects/ai-workspace/shared-ai-settings-hub.md`
-  - `01_projects/ai-workspace/unified-agent-boot-protocol.md`
+  - `.harness_engineering/file-operations-rules.md`
+  - `.obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md`
+  - `.obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md`
   - Codex/Gemini/Claude 전역 및 초기 설정 문서
 - 검증:
   - `rg`로 `Drive Viewer`, `AI_Workspace_Viewer`, `Google_Slides`, `PDF_Exports`, `project-bound`, `프로젝트 종속` 문구가 설정 파일 전체에서 검색됨을 확인했다.
@@ -155,14 +155,14 @@ Tags: #human/korean #human/decision #harness #changelog
   - 코드 모듈 분리 검토: `800`줄 / `60 KB`
   - 코드 분리 계획 필수: `1,000`줄 / `80 KB`
 - 변경 범위:
-  - `01_projects/ai-workspace/shared-ai-settings-hub.md`
-  - `01_projects/ai-workspace/unified-agent-boot-protocol.md`
-  - `00_Harness/file-operations-rules.md`
-  - `00_Harness/task-execution-protocol.md`
-  - `00_Harness/task-review-checklist.md`
-  - `00_Harness/task-completion-standards.md`
-  - `00_Harness/agent-memory-rules.md`
-  - `00_Harness/session-continuity-protocol.md`
+  - `.obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md`
+  - `.obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md`
+  - `.harness_engineering/file-operations-rules.md`
+  - `.harness_engineering/task-execution-protocol.md`
+  - `.harness_engineering/task-review-checklist.md`
+  - `.harness_engineering/task-completion-standards.md`
+  - `.harness_engineering/agent-memory-rules.md`
+  - `.harness_engineering/session-continuity-protocol.md`
   - `03_ai_notes/dataview-dashboards/vault-quality-dashboard.md`
   - Codex/Gemini/Claude 전역 진입 설정
 - 보존 기준:

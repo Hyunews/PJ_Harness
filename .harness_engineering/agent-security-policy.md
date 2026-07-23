@@ -21,17 +21,17 @@ tool: "claude"
 status: "active"
 source_path: ""
 related:
-  - "00_Harness/harness-engineering-index.md"
-  - "00_Harness/harness-change-history.md"
-  - "01_projects/ai-workspace/shared-ai-settings-hub.md"
-  - "01_projects/ai-workspace/unified-agent-boot-protocol.md"
-  - "00_Harness/ai-master-constitution.md"
+  - ".harness_engineering/harness-engineering-index.md"
+  - ".harness_engineering/harness-change-history.md"
+  - ".obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md"
+  - ".obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md"
+  - ".harness_engineering/ai-master-constitution.md"
 ---
 # <span style="color:#dc2626">보안 정책 (Security Policy)</span>
 # Harness Engineering v1
 
 Tags: #human/korean #human/warning #human/decision #harness #security
-관련 문서: [[00_Harness/harness-engineering-index.md]] · [[00_Harness/harness-change-history.md]] · [[01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[00_Harness/ai-master-constitution.md]]
+관련 문서: [[.harness_engineering/harness-engineering-index.md]] · [[.harness_engineering/harness-change-history.md]] · [[.obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[.obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[.harness_engineering/ai-master-constitution.md]]
 
 AI 에이전트가 반드시 준수해야 하는 보안 규칙.
 ai-master-constitution.md 제2조의 세부 구현이다.

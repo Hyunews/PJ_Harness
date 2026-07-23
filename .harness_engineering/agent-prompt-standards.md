@@ -19,17 +19,17 @@ tool: "claude"
 status: "active"
 source_path: ""
 related:
-  - "00_Harness/harness-engineering-index.md"
-  - "00_Harness/harness-change-history.md"
-  - "01_projects/ai-workspace/shared-ai-settings-hub.md"
-  - "01_projects/ai-workspace/unified-agent-boot-protocol.md"
-  - "00_Harness/task-execution-protocol.md"
+  - ".harness_engineering/harness-engineering-index.md"
+  - ".harness_engineering/harness-change-history.md"
+  - ".obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md"
+  - ".obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md"
+  - ".harness_engineering/task-execution-protocol.md"
 ---
 # 프롬프트 표준 (Prompt Standards)
 # Harness Engineering v1
 
 Tags: #human/korean #harness #prompt
-관련 문서: [[00_Harness/harness-engineering-index.md]] · [[00_Harness/harness-change-history.md]] · [[01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[00_Harness/task-execution-protocol.md]]
+관련 문서: [[.harness_engineering/harness-engineering-index.md]] · [[.harness_engineering/harness-change-history.md]] · [[.obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[.obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[.harness_engineering/task-execution-protocol.md]]
 
 사용자가 AI에게 효과적으로 작업을 지시하는 방법과 AI가 프롬프트를 해석하는 기준을 정의한다.
 
@@ -74,7 +74,7 @@ Tags: #human/korean #harness #prompt
 ```
 [목표] [주제]에 대한 [type] 문서를 만들어줘.
 [맥락] [프로젝트명] 프로젝트용이야. [배경 설명]
-[범위] [저장 위치] 또는 01_projects/[project]/ 에 저장해줘.
+[범위] [저장 위치] 또는 .obsidian/01_projects/[project]/ 에 저장해줘.
 [형식] 한국어로, 표준 frontmatter 포함해서.
 ```
 

@@ -20,17 +20,17 @@ status: "active"
 
 source_path: ""
 related:
-  - "00_Harness/harness-engineering-index.md"
-  - "00_Harness/harness-change-history.md"
-  - "01_projects/ai-workspace/shared-ai-settings-hub.md"
-  - "01_projects/ai-workspace/unified-agent-boot-protocol.md"
-  - "00_Harness/ai-master-constitution.md"
+  - ".harness_engineering/harness-engineering-index.md"
+  - ".harness_engineering/harness-change-history.md"
+  - ".obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md"
+  - ".obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md"
+  - ".harness_engineering/ai-master-constitution.md"
 ---
 # <span style="color:#7c3aed">의사결정 규칙 (Decision Rules)</span>
 # Harness Engineering v1
 
 Tags: #human/korean #human/decision #harness
-관련 문서: [[00_Harness/harness-engineering-index.md]] · [[00_Harness/harness-change-history.md]] · [[01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[00_Harness/ai-master-constitution.md]]
+관련 문서: [[.harness_engineering/harness-engineering-index.md]] · [[.harness_engineering/harness-change-history.md]] · [[.obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[.obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[.harness_engineering/ai-master-constitution.md]]
 
 AI가 작업 중 판단이 필요한 상황에서 어떻게 결정하는지 명확히 정의한다.
 "모르겠으면 물어본다"가 기본 원칙이지만, 자율 결정 가능한 범위도 명시한다.
@@ -97,8 +97,8 @@ E. 작업 방향 불명확
 
 ```
 1순위: 사용자 직접 지시 (현재 세션)
-2순위: [[00_Harness/ai-master-constitution.md]] (보안·무결성)
-3순위: 이 하네스 파일들 (00_Harness/)
+2순위: [[.harness_engineering/ai-master-constitution.md]] (보안·무결성)
+3순위: 이 하네스 파일들 (.harness_engineering/)
 4순위: Shared AI Settings Hub
 5순위: AI별 전역 설정 (%USERPROFILE%\.claude\CLAUDE.md 등)
 6순위: 프로젝트 로컬 설정

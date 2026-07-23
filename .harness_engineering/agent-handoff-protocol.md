@@ -21,18 +21,18 @@ status: "active"
 
 source_path: ""
 related:
-  - "00_Harness/harness-engineering-index.md"
-  - "00_Harness/harness-change-history.md"
-  - "01_projects/ai-workspace/shared-ai-settings-hub.md"
-  - "01_projects/ai-workspace/unified-agent-boot-protocol.md"
-  - "00_Harness/agent-role-definitions.md"
-  - "00_Harness/agent-memory-rules.md"
+  - ".harness_engineering/harness-engineering-index.md"
+  - ".harness_engineering/harness-change-history.md"
+  - ".obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md"
+  - ".obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md"
+  - ".harness_engineering/agent-role-definitions.md"
+  - ".harness_engineering/agent-memory-rules.md"
 ---
 # 에이전트 인수인계 프로토콜 (Agent Handoff Protocol)
 # Harness Engineering v1
 
 Tags: #human/korean #human/decision #harness #handoff
-관련 문서: [[00_Harness/harness-engineering-index.md]] · [[00_Harness/harness-change-history.md]] · [[01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[00_Harness/agent-role-definitions.md]]
+관련 문서: [[.harness_engineering/harness-engineering-index.md]] · [[.harness_engineering/harness-change-history.md]] · [[.obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[.obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[.harness_engineering/agent-role-definitions.md]]
 
 AI 간 작업 인수인계, 세션 간 컨텍스트 전달, 협업 방식을 정의한다.
 

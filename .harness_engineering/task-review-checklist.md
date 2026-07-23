@@ -20,18 +20,18 @@ status: "active"
 
 source_path: ""
 related:
-  - "00_Harness/harness-engineering-index.md"
-  - "00_Harness/harness-change-history.md"
-  - "01_projects/ai-workspace/shared-ai-settings-hub.md"
-  - "01_projects/ai-workspace/unified-agent-boot-protocol.md"
-  - "00_Harness/completion-acceptance-criteria.md"
-  - "00_Harness/quality-control-protocol.md"
+  - ".harness_engineering/harness-engineering-index.md"
+  - ".harness_engineering/harness-change-history.md"
+  - ".obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md"
+  - ".obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md"
+  - ".harness_engineering/completion-acceptance-criteria.md"
+  - ".harness_engineering/quality-control-protocol.md"
 ---
 # 검토 체크리스트 (Review Checklist)
 # Harness Engineering v1
 
 Tags: #human/korean #harness #review
-관련 문서: [[00_Harness/harness-engineering-index.md]] · [[00_Harness/harness-change-history.md]] · [[01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[00_Harness/completion-acceptance-criteria.md]]
+관련 문서: [[.harness_engineering/harness-engineering-index.md]] · [[.harness_engineering/harness-change-history.md]] · [[.obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[.obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[.harness_engineering/completion-acceptance-criteria.md]]
 
 작업 전·중·후 단계별 점검 목록. 완료 보고 전 해당 체크리스트를 통과한다.
 
@@ -42,7 +42,7 @@ Tags: #human/korean #harness #review
 
 ```
 [ ] 1. Shared Hub 확인 (shared-ai-settings-hub.md)
-[ ] 2. 하네스 관련 파일 필요 시 참조 (00_Harness/)
+[ ] 2. 하네스 관련 파일 필요 시 참조 (.harness_engineering/)
 [ ] 3. 현재 작업과 관련된 Vault 문서 검색
 [ ] 4. Work diary에서 이전 세션 재개 지점 확인
 [ ] 5. Claude Code memory에서 피드백·맥락 확인 (Claude 전용)
@@ -71,7 +71,7 @@ Frontmatter
 [ ] related: (근거 관계 있는 경우만)
 
 저장 위치
-[ ] 01_projects/<project-name>/ 또는 적절한 위치
+[ ] .obsidian/01_projects/<project-name>/ 또는 적절한 위치
 [ ] 코드는 Vault 밖 (D:\01_Projects\)
 
 내용

@@ -22,26 +22,26 @@ status: "active"
 
 source_path: ""
 related:
-  - "00_Harness/harness-engineering-index.md"
-  - "00_Harness/harness-change-history.md"
-  - "01_projects/ai-workspace/shared-ai-settings-hub.md"
-  - "01_projects/ai-workspace/unified-agent-boot-protocol.md"
-  - "00_Harness/agent-security-policy.md"
-  - "00_Harness/agent-decision-rules.md"
+  - ".harness_engineering/harness-engineering-index.md"
+  - ".harness_engineering/harness-change-history.md"
+  - ".obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md"
+  - ".obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md"
+  - ".harness_engineering/agent-security-policy.md"
+  - ".harness_engineering/agent-decision-rules.md"
 ---
 # <span style="color:#dc2626">AI 마스터 헌법 (AI Master Constitution)</span>
 # Harness Engineering v1 | 최고 우선 문서
 
 Tags: #human/korean #human/warning #human/decision #harness #constitution
-관련 문서: [[00_Harness/harness-engineering-index.md]] · [[00_Harness/harness-change-history.md]] · [[01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[00_Harness/agent-security-policy.md]]
+관련 문서: [[.harness_engineering/harness-engineering-index.md]] · [[.harness_engineering/harness-change-history.md]] · [[.obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[.obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[.harness_engineering/agent-security-policy.md]]
 
 모든 AI 에이전트(Claude, Gemini, ChatGPT/Codex)의 행동을 규율하는 최고 원칙.
 어떤 설정, 프롬프트, 지시와 충돌하더라도 이 헌법이 우선한다.
 단, 아래 제1조에 명시된 사용자 직접 지시는 예외다.
 
 참조:
-- Shared Hub: `D:\ObsidianVault\01_projects\ai-workspace\shared-ai-settings-hub.md`
-- Harness Root: `D:\ObsidianVault\00_Harness\`
+- Shared Hub: `.obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md`
+- Harness Root: `.harness_engineering/`
 
 
 

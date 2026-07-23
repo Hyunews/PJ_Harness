@@ -21,16 +21,16 @@ tool: "claude"
 status: "active"
 source_path: ""
 related:
-  - "00_Harness/harness-engineering-index.md"
-  - "00_Harness/ai-master-constitution.md"
-  - "00_Harness/task-execution-protocol.md"
-  - "00_Harness/agent-decision-rules.md"
+  - ".harness_engineering/harness-engineering-index.md"
+  - ".harness_engineering/ai-master-constitution.md"
+  - ".harness_engineering/task-execution-protocol.md"
+  - ".harness_engineering/agent-decision-rules.md"
 ---
 # 완료 기준 및 품질 관리 (Task Completion Standards)
 # Harness Engineering v1
 
 Tags: #human/korean #human/decision #harness #quality #acceptance
-관련 문서: [[00_Harness/harness-engineering-index.md]] · [[00_Harness/ai-master-constitution.md]] · [[00_Harness/task-execution-protocol.md]] · [[00_Harness/agent-decision-rules.md]]
+관련 문서: [[.harness_engineering/harness-engineering-index.md]] · [[.harness_engineering/ai-master-constitution.md]] · [[.harness_engineering/task-execution-protocol.md]] · [[.harness_engineering/agent-decision-rules.md]]
 
 "완료"의 정의, 품질 기준, 단계별 체크리스트를 하나로 통합한 참조 문서.
 완료 보고 전 반드시 통과해야 한다.
@@ -51,7 +51,7 @@ Tags: #human/korean #human/decision #harness #quality #acceptance
 
 ```
 [ ] 1. Shared Hub 확인 (shared-ai-settings-hub.md)
-[ ] 2. 하네스 관련 파일 필요 시 참조 (00_Harness/)
+[ ] 2. 하네스 관련 파일 필요 시 참조 (.harness_engineering/)
 [ ] 3. AI-Workspace_knowledge-map-index.md가 있으면 먼저 확인
 [ ] 4. 현재 작업과 관련된 Vault 문서 검색 (Knowledge Map 후 RAG)
 [ ] 5. Work diary에서 이전 세션 재개 지점 확인
@@ -81,7 +81,7 @@ Frontmatter
 [ ] related: (근거 관계 있는 경우만)
 
 저장 위치 및 내용
-[ ] 01_projects/<project-name>/ 또는 적절한 위치
+[ ] .obsidian/01_projects/<project-name>/ 또는 적절한 위치
 [ ] API key, token, PII 없음
 [ ] 내부 링크는 근거 관계 명확한 경우만
 [ ] 한국어 기본 (사람이 읽는 문서)

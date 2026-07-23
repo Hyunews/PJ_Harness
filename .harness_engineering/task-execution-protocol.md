@@ -21,18 +21,18 @@ status: "active"
 
 source_path: ""
 related:
-  - "00_Harness/harness-engineering-index.md"
-  - "00_Harness/harness-change-history.md"
-  - "01_projects/ai-workspace/shared-ai-settings-hub.md"
-  - "01_projects/ai-workspace/unified-agent-boot-protocol.md"
-  - "00_Harness/agent-decision-rules.md"
-  - "00_Harness/task-completion-standards.md"
+  - ".harness_engineering/harness-engineering-index.md"
+  - ".harness_engineering/harness-change-history.md"
+  - ".obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md"
+  - ".obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md"
+  - ".harness_engineering/agent-decision-rules.md"
+  - ".harness_engineering/task-completion-standards.md"
 ---
 # 작업 실행 프로토콜 (Task Execution Protocol)
 # Harness Engineering v1
 
 Tags: #human/korean #human/decision #harness #execution
-관련 문서: [[00_Harness/harness-engineering-index.md]] · [[00_Harness/harness-change-history.md]] · [[01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[00_Harness/agent-decision-rules.md]]
+관련 문서: [[.harness_engineering/harness-engineering-index.md]] · [[.harness_engineering/harness-change-history.md]] · [[.obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[.obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[.harness_engineering/agent-decision-rules.md]]
 
 AI가 작업을 시작부터 완료까지 처리하는 표준 절차.
 
@@ -45,7 +45,7 @@ AI가 작업을 시작부터 완료까지 처리하는 표준 절차.
 1. 현재 사용자 요청과 활성 시스템 지시 확인
 2. 전역 설정 파일 로드 (CLAUDE.md 등 — 자동)
 3. Shared AI Settings Hub 확인
-4. 이 하네스(00_Harness/) 관련 파일 참조
+4. 이 하네스(.harness_engineering/) 관련 파일 참조
 5. Vault에서 작업 관련 기존 문서 검색
 6. 관련도 높은 문서 읽기
 7. Work diary에서 이전 세션 재개 지점 확인
@@ -94,7 +94,7 @@ Vault 검색 절차:
 1. RAG 쿼리로 의미 유사 문서 탐색
 2. similarity 높은 문서 Read로 읽기
 3. 기존 문서가 있으면 중복 방지
-4. 저장 위치 확인 (01_projects/<project> 또는 다른 위치)
+4. 저장 위치 확인 (.obsidian/01_projects/<project> 또는 다른 위치)
 5. `40 KB` 초과 파일은 전체 읽기 전에 headings, `rg`, line window로 필요한 범위를 먼저 좁힘
 ```
 

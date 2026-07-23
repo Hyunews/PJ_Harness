@@ -1,4 +1,4 @@
-﻿---
+---
 category: "AI-Governance"
 major_category: "AI-Governance"
 middle_category: "Harness"
@@ -22,17 +22,17 @@ status: "active"
 
 source_path: ""
 related:
-  - "00_Harness/harness-engineering-index.md"
-  - "00_Harness/harness-change-history.md"
-  - "01_projects/ai-workspace/shared-ai-settings-hub.md"
-  - "01_projects/ai-workspace/unified-agent-boot-protocol.md"
-  - "00_Harness/agent-security-policy.md"
+  - ".harness_engineering/harness-engineering-index.md"
+  - ".harness_engineering/harness-change-history.md"
+  - ".obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md"
+  - ".obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md"
+  - ".harness_engineering/agent-security-policy.md"
 ---
 # <span style="color:#d97706">파일 운영 규칙 (File Operations Rules)</span>
 # Harness Engineering v1
 
 Tags: #human/korean #human/warning #human/decision #harness #sync
-관련 문서: [[00_Harness/harness-engineering-index.md]] · [[00_Harness/harness-change-history.md]] · [[01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[00_Harness/agent-security-policy.md]]
+관련 문서: [[.harness_engineering/harness-engineering-index.md]] · [[.harness_engineering/harness-change-history.md]] · [[.obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[.obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[.harness_engineering/agent-security-policy.md]]
 
 Vault 및 D:\ 드라이브 내 모든 파일 작업의 표준을 정의한다.
 
@@ -60,7 +60,7 @@ Vault 및 D:\ 드라이브 내 모든 파일 작업의 표준을 정의한다.
 **고정 이름 예외:**
 - AI 도구가 파일명을 고정해서 읽는 루트 설정 파일: `AGENTS.md`, `GEMINI.md`, `CLAUDE.md`, `RESUME.md`
 - Obsidian 또는 플러그인이 고정 경로를 요구하는 템플릿·설정 파일
-- Daily Note: `03_ai_notes/daily-views/YYYY-MM-DD.md`
+- Daily Note: `.obsidian/03_ai_notes/daily-views/YYYY-MM-DD.md`
 
 **금지:**
 - 날짜 prefix가 들어간 신규 Markdown 파일
@@ -81,22 +81,24 @@ Markdown 파일명 규칙과 동일. 최종 보고서·공유 문서에 사용.
 ## 3. 저장 위치 규칙
 
 ```
-D:\ObsidianVault\
-├── 00_inbox\           임시 보관, 분류 전 항목
-├── 00_Harness\         이 하네스 시스템 (AI 운영 지침)
-├── 01_projects\        프로젝트별 작업 문서
-│   └── <project-name>\ 예: sample-project, ai-workspace
-├── 02_documents\       프로젝트 무관 일반 문서
-├── 03_ai_notes\        AI 작업 기록
-│   └── work-logs\
-│       ├── claude\
-│       ├── gemini\
-│       └── codex\
-├── 04_attachments\     PDF, 이미지
-│   └── <project-name>\
-├── 90_references\      외부 참조, 리서치 자료
-│   └── <topic>\
-└── 99_archive\         완료·비활성 문서
+PJ_Harness/
+├── .harness_engineering/    이 하네스 시스템 (AI 운영 지침)
+└── .obsidian/               옵시디언 노트 및 설정 관리 폴더
+    ├── 00_inbox/            임시 보관, 분류 전 항목
+    ├── .obsidian/01_projects/         프로젝트별 작업 문서
+    │   └── <project-name>/  예: sample-project, ai-workspace
+    ├── 02_documents/        프로젝트 무관 일반 문서
+    ├── 03_ai_notes/         AI 작업 기록
+    │   └── work-logs/
+    │       ├── claude/
+    │       ├── gemini/
+    │       ├── codex/
+    │       └── antigravity/
+    ├── 04_attachments/      PDF, 이미지
+    │   └── <project-name>/
+    ├── 90_references/       외부 참조, 리서치 자료
+    │   └── <topic>/
+    └── 99_archive/          완료·비활성 문서
 ```
 
 **코드·실험 파일:** Vault가 아닌 `D:\01_Projects\` 또는 지정 작업 폴더에 저장.  
@@ -136,7 +138,7 @@ related:
 | `internal` | Vault 내부 전용 (기본값) | 절대 공개되지 않는다 |
 | `pii` | 개인정보·기밀 | 발행 절대 금지. `23_Core-Project` 기밀 파일 등 |
 
-> **게이트는 소스에서 강제한다.** 발행 시점 수동 판정이 아니라 이 필드가 진실의 원천이다. 발행 대장은 [[01_projects/geunseong-ai-hub/publish-map.md]].
+> **게이트는 소스에서 강제한다.** 발행 시점 수동 판정이 아니라 이 필드가 진실의 원천이다. 발행 대장은 [[.obsidian/01_projects/geunseong-ai-hub/publish-map.md]].
 > **성격상 기계 생성물·데이터·로그(예: `agent-office`, `video-script-rag`, `03_ai_notes/work-logs`, `99_archive`)는 항상 `internal`이며 공개 승격 대상이 아니다.**
 > 기존 노트는 미지정 상태이므로 안전측 기본값 `internal`이 적용된다. 공개할 노트에만 `visibility: public`을 명시적으로 부여한다(백필은 점진적).
 
@@ -197,11 +199,11 @@ AI가 읽고 요약하고 검증할 수 있도록 Markdown과 코드 파일은 �
 
 ```
 ✅ 소문자, 숫자, 하이픈(-), 언더스코어(_)
-❌ 스페이스, 한국어, 대문자 (단, 00_Harness 등 명시된 예외 제외)
+❌ 스페이스, 한국어, 대문자 (단, .harness_engineering 등 명시된 예외 제외)
 ```
 
 루트 폴더 고정 구조:
-`00_inbox` `00_Harness` `00_imported_from_d` `01_projects` `02_documents` `03_ai_notes` `04_attachments` `90_references` `99_archive`
+`00_inbox` `.harness_engineering` `00_imported_from_d` `01_projects` `02_documents` `03_ai_notes` `04_attachments` `90_references` `99_archive`
 
 ---
 

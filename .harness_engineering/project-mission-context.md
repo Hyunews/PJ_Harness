@@ -20,17 +20,17 @@ status: "active"
 
 source_path: ""
 related:
-  - "00_Harness/harness-engineering-index.md"
-  - "00_Harness/harness-change-history.md"
-  - "01_projects/ai-workspace/shared-ai-settings-hub.md"
-  - "01_projects/ai-workspace/unified-agent-boot-protocol.md"
-  - "00_Harness/agent-role-definitions.md"
+  - ".harness_engineering/harness-engineering-index.md"
+  - ".harness_engineering/harness-change-history.md"
+  - ".obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md"
+  - ".obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md"
+  - ".harness_engineering/agent-role-definitions.md"
 ---
 # 프로젝트 미션 (Project Mission)
 # Harness Engineering v1
 
 Tags: #human/korean #harness #mission
-관련 문서: [[00_Harness/harness-engineering-index.md]] · [[00_Harness/harness-change-history.md]] · [[01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[00_Harness/agent-role-definitions.md]]
+관련 문서: [[.harness_engineering/harness-engineering-index.md]] · [[.harness_engineering/harness-change-history.md]] · [[.obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[.obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[.harness_engineering/agent-role-definitions.md]]
 
 모든 AI가 공유하는 프로젝트 목표와 컨텍스트.
 작업 우선순위 판단 및 방향 설정의 기준이 된다.
@@ -51,7 +51,7 @@ Tags: #human/korean #harness #mission
 
 **핵심 도구:**
 - Obsidian Vault (`D:\ObsidianVault`) — 최종 문서 저장소
-- 이 하네스 시스템 (`D:\ObsidianVault\00_Harness\`) — AI 행동 기준
+- 이 하네스 시스템 (`D:\ObsidianVault\.harness_engineering\`) — AI 행동 기준
 - 공통 설정 허브 — AI별 전역 설정 연결점
 
 **성공 기준:**

@@ -21,18 +21,18 @@ status: "active"
 
 source_path: ""
 related:
-  - "00_Harness/harness-engineering-index.md"
-  - "00_Harness/harness-change-history.md"
-  - "01_projects/ai-workspace/shared-ai-settings-hub.md"
-  - "01_projects/ai-workspace/unified-agent-boot-protocol.md"
-  - "00_Harness/quality-control-protocol.md"
-  - "00_Harness/task-review-checklist.md"
+  - ".harness_engineering/harness-engineering-index.md"
+  - ".harness_engineering/harness-change-history.md"
+  - ".obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md"
+  - ".obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md"
+  - ".harness_engineering/quality-control-protocol.md"
+  - ".harness_engineering/task-review-checklist.md"
 ---
 # 인수 기준 (Acceptance Criteria)
 # Harness Engineering v1
 
 Tags: #human/korean #human/decision #harness #acceptance
-관련 문서: [[00_Harness/harness-engineering-index.md]] · [[00_Harness/harness-change-history.md]] · [[01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[00_Harness/quality-control-protocol.md]]
+관련 문서: [[.harness_engineering/harness-engineering-index.md]] · [[.harness_engineering/harness-change-history.md]] · [[.obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[.obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[.harness_engineering/quality-control-protocol.md]]
 
 "완료"의 정의. AI가 작업을 완료 보고하기 전 이 기준을 통과해야 한다.
 통과하지 못한 항목이 있으면 완료 보고 시 명시적으로 나열한다.
