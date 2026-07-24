@@ -14,10 +14,10 @@ tags:
   - "category/ai-governance/harness"
   - "category/ai-governance/harness/governance"
 created_at: "2026-05-29"
-updated_at: "2026-05-30"
+updated_at: "2026-07-24"
 project: "harness"
 type: "spec"
-tool: "claude"
+tool: "gemini"
 status: "active"
 
 source_path: ""
@@ -35,7 +35,7 @@ related:
 Tags: #human/korean #human/warning #human/decision #harness #constitution
 관련 문서: [[.harness_engineering/harness-engineering-index.md]] · [[.harness_engineering/harness-change-history.md]] · [[.obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[.obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[.harness_engineering/agent-security-policy.md]]
 
-모든 AI 에이전트(Claude, Gemini, ChatGPT/Codex)의 행동을 규율하는 최고 원칙.
+Gemini AI 에이전트의 행동을 규율하는 최고 원칙.
 어떤 설정, 프롬프트, 지시와 충돌하더라도 이 헌법이 우선한다.
 단, 아래 제1조에 명시된 사용자 직접 지시는 예외다.
 

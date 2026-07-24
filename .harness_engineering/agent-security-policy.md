@@ -14,10 +14,10 @@ tags:
   - "category/ai-governance/harness"
   - "category/ai-governance/harness/security"
 created_at: "2026-05-29"
-updated_at: "2026-05-30"
+updated_at: "2026-07-24"
 project: "harness"
 type: "spec"
-tool: "claude"
+tool: "gemini"
 status: "active"
 source_path: ""
 related:

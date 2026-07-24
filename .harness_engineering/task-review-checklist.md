@@ -12,10 +12,10 @@ tags:
   - "category/ai-governance/harness"
   - "category/ai-governance/harness/checklist"
 created_at: "2026-05-29"
-updated_at: "2026-06-05"
+updated_at: "2026-07-24"
 project: "harness"
 type: "spec"
-tool: "claude"
+tool: "gemini"
 status: "active"
 
 source_path: ""
@@ -45,7 +45,7 @@ Tags: #human/korean #harness #review
 [ ] 2. 하네스 관련 파일 필요 시 참조 (.harness_engineering/)
 [ ] 3. 현재 작업과 관련된 Vault 문서 검색
 [ ] 4. Work diary에서 이전 세션 재개 지점 확인
-[ ] 5. Claude Code memory에서 피드백·맥락 확인 (Claude 전용)
+[ ] 5. Gemini Work diary/메모리에서 피드백·맥락 확인
 [ ] 6. 작업 범위와 저장 위치 결정
 ```
 
@@ -72,7 +72,7 @@ Frontmatter
 
 저장 위치
 [ ] .obsidian/01_projects/<project-name>/ 또는 적절한 위치
-[ ] 코드는 Vault 밖 (D:\01_Projects\)
+[ ] 코드는 Vault 통합 프로젝트 내 (C:\Users\kilak\Desktop\PJ_Harness\01_projects\)
 
 내용
 [ ] API key, token, PII 없음

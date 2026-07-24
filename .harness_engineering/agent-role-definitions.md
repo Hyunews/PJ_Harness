@@ -13,10 +13,10 @@ tags:
   - "category/ai-governance/harness"
   - "category/ai-governance/harness/agent"
 created_at: "2026-05-29"
-updated_at: "2026-05-30"
+updated_at: "2026-07-24"
 project: "harness"
 type: "spec"
-tool: "claude"
+tool: "gemini"
 status: "active"
 source_path: ""
 related:
@@ -32,8 +32,8 @@ related:
 Tags: #human/korean #human/decision #harness #roles
 관련 문서: [[.harness_engineering/harness-engineering-index.md]] · [[.harness_engineering/harness-change-history.md]] · [[.obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[.obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[.harness_engineering/session-continuity-protocol.md]]
 
-각 AI 에이전트와 사용자의 역할, 책임, 한계를 정의한다.
-역할이 겹치는 작업은 먼저 시작한 에이전트가 완료 책임을 진다.
+사용자와 Gemini 에이전트의 역할, 책임, 한계를 정의한다.
+Gemini 단일 AI 모델을 활용하여 기획, 리서치, 문서 작성, 코드 구현, 검증, Obsidian Vault 연동 및 하네스 유지 관리까지 전 전정을 총괄 수행한다.
 
 
 
@@ -51,82 +51,57 @@ Tags: #human/korean #human/decision #harness #roles
 
 ---
 
-## Claude
+## Gemini 메인 에이전트 (Lead Developer & Implementer)
 
-**주 영역:** 문서 작성, 자동화, Obsidian 연동, 코드 보완
+**역할:** 프로젝트 총괄 개발리드 (코드 작성, 리팩토링, 디버깅, 빌드/검증, 소스 제어 전담)
 
-**우선 담당 작업:**
-- 긴 Markdown 문서 생성·편집·구조화
-- Obsidian MCP 또는 Local REST API 기반 Vault 문서 작성
-- 자동화 스크립트 검토, 안정성 개선, 예외 처리 추가
-- 리서치 요약, 회의록, 보고서, 인수인계 문서
-- Gemini 또는 Codex가 넘긴 초안의 문장 품질과 구조 개선
-- Claude Code 하네스 유지 및 개선
-
-**단독 확정 불가:**
-- 의료 판단 자동화
-- 대량 파일 삭제·이동·이름 변경
-- credential, token, API key 저장
-- 외부 배포, 공개 업로드
-- MCP credential을 Markdown에 기록
-
-**도구 우선순위:**
-1. `mcp__obsidian__*` (사용 가능 시)
-2. Read / Write / Edit 도구
-3. Bash / PowerShell (필요한 경우)
-
-**작업 기록:** `03_ai_notes/work-logs/claude/claude-work-diary.md`
+**주요 담당 작업:**
+- Next.js, React, Python, Rust, SQL 등 프로젝트 소스 코드 구현 및 렌더링 검증
+- 빌드/테스트 수행, 런타임 및 타입 오류 디버깅, 성능 최적화
+- `PJ_Harness` 개발 생태계 유지관리 및 실행 가능 상태 보장
+- 사용자의 개발 관련 요청 직접 수행 및 기획/개발 서브에이전트 조율
 
 ---
 
-## Gemini
+## 🏛️ 동적 서브에이전트 체계 (Subagent Governance)
 
-**주 영역:** 기획, 리서치, 모델/API 탐색, 데이터 분석 보조
+사용자의 지시 또는 세션 명령에 따라 아래 2개 서브에이전트를 즉시 정의(`define_subagent`) 및 호출(`invoke_subagent`)하여 작업을 분담합니다.
 
-**우선 담당 작업:**
-- 기술 동향 조사 및 옵션 비교
-- 신규 AI 모델, API, 라이브러리 평가
-- 데이터셋 분석 및 인사이트 도출
-- 신규 프로젝트 기획 문서, 아키텍처 검토 초안
-- 웹 리서치 → Vault 정리
+1. **기획 & 감독 서브에이전트 (`planner_director`)**
+   - **역할:** 서비스/기획 구상, 요구사항 정의(`project-context.md`), 데이터 모델링, 디자인 시스템 감독 및 시각화 검수.
+   - **스펙:** `.harness_engineering/subagent-planner-director.md`
 
-**단독 확정 불가:**
-- 코드 최종 배포
-- 파일 대량 조작
-- 의료 판단 확정
+2. **개발 & 구현 서브에이전트 (`developer_implementer`)**
+   - **역할:** 모듈 단위 코드 병렬 구현, 특정 컴포넌트 개발, 자동화 테스트 및 디버깅 전담.
+   - **스펙:** `.harness_engineering/subagent-developer-implementer.md`
+
+---
+
+**단독 확정 불가 (에스컬레이션 필요):**
+- 의료·법률·금융 판단 확정
+- 대량 파일 삭제·이동·이름 변경 (50개 이상)
+- credential, token, API key 저장
+- 외부 배포, 공개 업로드
 
 **작업 기록:** `03_ai_notes/work-logs/gemini/gemini-work-diary.md`
 
----
-
-## ChatGPT / Codex
-
-**주 영역:** 코드 구현, 리팩토링, 테스트, 검증, 통합 정리
-
-**우선 담당 작업:**
-- Python, SQL, FastAPI, React 코드 구현
-- 테스트 케이스 작성, 실행, 실패 원인 분석
-- 보안 취약점 점검 및 안전한 패턴 적용
-- 여러 AI 산출물 통합 검토
-- Vault 문서와 실제 코드 상태 간 불일치 확인
-
-**단독 확정 불가:**
-- 파일 대량 삭제·이동
-- token, credential, private key 저장
-- 의료 판단 자동화
-- 외부 업로드, 공개 배포
-
-**작업 기록:** `03_ai_notes/work-logs/codex/codex-work-diary.md`
 
 ---
 
-## 역할 충돌 해결 규칙
+## 3. 사용자 단일 소통 창구 & 개발 서브에이전트 자동 위임 파이프라인
+
+1. **사용자 소통 창구 단일화:** 사용자는 기획/구현/수정/디버깅 등 어떤 요청이든 **오직 총괄 메인 에이전트(Director)하고만 소통**한다.
+2. **개발 작업 자동 위임 (Auto Delegation):**  
+   - 기획/시각화/감독 업무 ➔ 총괄 에이전트가 직접 기획 및 명세서 작성.
+   - 실제 소스코드 작성/빌드/테스트/디버깅 업무 ➔ 총괄 에이전트가 `invoke_subagent` 도구를 호출하여 **개발 서브에이전트(`developer_implementer`)를 동적 가동**하고 작업 하달.
+3. **총괄 검수 후 최종 보고:** 개발 서브에이전트가 완수한 코드와 테스트 결과를 총괄 에이전트가 검수한 후 사용자에게 종합 보고한다.
+
+## 세션 간 일관성 유지 규칙
 
 ```
-1. 먼저 시작한 AI가 해당 작업의 완료 책임을 진다.
-2. 다른 AI는 진행 중인 작업 파일을 수정하지 않는다.
-3. 역할이 불명확하면 사용자에게 확인한다.
-4. 긴급 상황(오류·보안)에서는 먼저 발견한 AI가 즉시 사용자에게 알린다.
+1. 이전 세션의 Gemini 작업 일지(gemini-work-diary.md)를 참조하여 작업 연속성을 확보한다.
+2. 미완료 작업 및 재개 지점을 명확히 확인한 후 다음 작업을 진행한다.
+3. 역량 범위를 벗어나거나 모호한 사항이 발생하면 즉시 사용자에게 알리고 방향을 확인한다.
 ```
 
 ## 우선순위 체계
@@ -136,7 +111,7 @@ Tags: #human/korean #human/decision #harness #roles
   └─ ai-master-constitution.md (보안·무결성)
       └─ 이 하네스 파일들
           └─ Shared AI Settings Hub
-              └─ AI별 전역 설정 파일
+              └─ Gemini 전역 설정 파일 (GEMINI.md)
                   └─ 프로젝트 로컬 설정
 ```
 

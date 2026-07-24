@@ -12,10 +12,10 @@ tags:
   - "category/ai-governance/harness"
   - "category/ai-governance/harness/workflow"
 created_at: "2026-05-29"
-updated_at: "2026-05-30"
+updated_at: "2026-07-24"
 project: "harness"
 type: "spec"
-tool: "claude"
+tool: "gemini"
 status: "active"
 source_path: ""
 related:
@@ -32,7 +32,7 @@ related:
 Tags: #human/korean #harness #workflow
 관련 문서: [[.harness_engineering/harness-engineering-index.md]] · [[.harness_engineering/harness-change-history.md]] · [[.obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[.obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[.harness_engineering/task-execution-protocol.md]]
 
-AI 에이전트의 주요 작업 흐름을 다이어그램으로 표현한다.
+Gemini 에이전트의 주요 작업 흐름을 다이어그램으로 표현한다.
 
 
 
@@ -46,7 +46,7 @@ AI 에이전트의 주요 작업 흐름을 다이어그램으로 표현한다.
                             │
                             ▼
                     ┌───────────────┐
-                    │  전역 설정 로드 │  ← CLAUDE.md / GEMINI.md / AGENTS.md
+                    │  전역 설정 로드 │  ← GEMINI.md / AGENTS.md
                     └───────┬───────┘
                             │
                             ▼
@@ -106,7 +106,7 @@ AI 에이전트의 주요 작업 흐름을 다이어그램으로 표현한다.
                   │
                   ▼
           ┌────────────────┐
-          │  Work Diary    │  ← 03_ai_notes/work-logs/
+          │  Work Diary    │  ← 03_ai_notes/work-logs/gemini/
           │  업데이트       │
           └────────────────┘
 ```
@@ -146,75 +146,62 @@ AI 에이전트의 주요 작업 흐름을 다이어그램으로 표현한다.
 
 ---
 
-## 3. AI 협업 흐름
+## 3. Gemini 단일 에이전트 작업 흐름
 
 ```
 사용자 요청
      │
      ▼
- ┌─────────┐     기획·리서치      ┌─────────┐
- │ Claude  │ ──────────────────▶ │ Gemini  │
- │         │ ◀────────────────── │         │
- │ 문서·   │    초안·조사 결과    │ 리서치· │
- │ 자동화  │                     │ 기획    │
- └────┬────┘                     └─────────┘
-      │
-      │  코드 구현 위임
-      ▼
- ┌─────────┐
- │ Codex   │
- │         │
- │ 코드·   │
- │ 테스트  │
- └────┬────┘
-      │
-      │ 결과물 반환
-      ▼
- ┌─────────┐
- │ Claude  │
- │         │  ──▶  Vault 저장
- │ 통합·   │  ──▶  Work Diary
- │ 정리    │  ──▶  사용자 보고
- └─────────┘
+ ┌───────────────────────────────────────────────────┐
+ │ Gemini 에이전트                                   │
+ │                                                   │
+ │  1. 기획·리서치 (기술 조사, 아키텍처 검토)          │
+ │  2. 설계 문서화 (Vault 명세 작성, API 설계)        │
+ │  3. 코드 구현 & 테스트 (Python, Rust, FastAPI 등) │
+ │  4. 셀프 리뷰 & 검증 (품질 체크리스트 확인)        │
+ └─────────────────────────┬─────────────────────────┘
+                           │
+                           ▼
+             ┌───────────────────────────┐
+             │  Vault 저장               │
+             │  Work Diary 기록 (Gemini) │
+             │  사용자 결과 보고         │
+             └───────────────────────────┘
 
 [공통]
-각 AI는 작업 후 자신의 Work Diary에 기록
-인수인계: session-continuity-protocol.md 형식
+작업 완료 시 자신의 Work Diary(gemini-work-diary.md)에 기록
+세션 간 인수인계: session-continuity-protocol.md 참조
 ```
 
 ---
 
-## 4. 멀티 AI 개발 프로젝트 워크플로우 (일반)
-
-> 과거 Sample-Project 프로젝트(종료) 기준으로 만들어진 템플릿. 신규 개발 프로젝트에 그대로 적용한다.
+## 4. Gemini 개발 프로젝트 워크플로우 (일반)
 
 ```
 요구사항 정의 (사용자)
        │
        ▼
-  리서치·기획 (Gemini)
-  - 기술 옵션 조사
-  - 아키텍처 검토
+  1. 리서치·기획 (Gemini)
+  - 기술 옵션 조사 및 아키텍처 검토
        │
        ▼
-  설계 문서 (Claude)
-  - spec 문서 → Vault
-  - API 설계 문서
+  2. 설계 문서 작성 (Gemini)
+  - spec 문서 → Vault 저장
+  - API / 모듈 구조 설계
        │
        ▼
-  코드 구현 (Codex)
-  - Python / FastAPI / React
-  - 테스트 작성
+  3. 코드 구현 & 테스트 (Gemini)
+  - Python / Rust / FastAPI / React 구현
+  - 테스트 케이스 작성 및 단위 검증
        │
        ▼
-  코드 리뷰 (Claude + 사용자)
+  4. 검증 및 수정 (Gemini + 사용자)
+  - 품질 기준 체크리스트 수행 및 피드백 반영
        │
        ▼
-  통합·배포 준비 (Codex)
-       │
-       ▼
-  최종 문서화 (Claude)
-  - 완료 보고 → Vault
+  5. 최종 문서화 및 기록 (Gemini)
+  - 완료 보고 작성 → Vault 저장
+  - gemini-work-diary.md 갱신
 ```
 
 ---

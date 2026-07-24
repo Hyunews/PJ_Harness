@@ -13,10 +13,10 @@ tags:
   - "category/ai-governance/harness"
   - "category/ai-governance/harness/protocol"
 created_at: "2026-05-29"
-updated_at: "2026-05-30"
+updated_at: "2026-07-24"
 project: "harness"
 type: "spec"
-tool: "claude"
+tool: "gemini"
 status: "active"
 
 source_path: ""
@@ -142,6 +142,11 @@ Tags: #human/korean #human/warning #harness #recovery
 ```
 
 ---
+
+## 6. 트러블슈팅 일지(Troubleshooting Note) 자동 생성 강제 수칙
+
+1. **상세 원인 분석:** 에러가 발생하여 해결된 모든 빌드/런타임/환경 오류는 증상(Symptom), 근본 원인(Root Cause), 복구 명령(Solution)을 세밀하게 기록한다.
+2. **이중 축적:** 해결 직후 트러블슈팅 일지를 작성하여 **개발 블로그(`src/content/posts/`)와 Obsidian Vault(`02_documents/`) 두 곳에 즉시 지식 자산으로 축적**한다.
 
 ## 7. 실패 기록 (Work Diary)
 

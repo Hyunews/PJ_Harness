@@ -12,10 +12,10 @@ tags:
   - "category/ai-governance/harness"
   - "category/ai-governance/harness/spec"
 created_at: "2026-05-29"
-updated_at: "2026-05-30"
+updated_at: "2026-07-24"
 project: "harness"
 type: "spec"
-tool: "claude"
+tool: "gemini"
 status: "active"
 
 source_path: ""
@@ -32,7 +32,7 @@ related:
 Tags: #human/korean #harness #mission
 관련 문서: [[.harness_engineering/harness-engineering-index.md]] · [[.harness_engineering/harness-change-history.md]] · [[.obsidian/01_projects/ai-workspace/shared-ai-settings-hub.md]] · [[.obsidian/01_projects/ai-workspace/unified-agent-boot-protocol.md]] · [[.harness_engineering/agent-role-definitions.md]]
 
-모든 AI가 공유하는 프로젝트 목표와 컨텍스트.
+Gemini AI가 공유하고 준수해야 하는 프로젝트 목표와 컨텍스트.
 작업 우선순위 판단 및 방향 설정의 기준이 된다.
 
 
@@ -45,18 +45,24 @@ Tags: #human/korean #harness #mission
 
 ---
 
-## 1차 미션: AI 워크스페이스 관리
+## 1차 미션: AI 워크스페이스 & 활성 프로젝트 관리
 
-**목표:** Claude, Gemini, Codex 세 AI가 일관된 기준으로 협업하는 환경 유지
+**목표:** Gemini AI 모델이 일관된 기준으로 프로젝트를 수행하는 환경 유지
+
+**현재 활성 프로젝트:**
+- 🟢 **`01_dev-learning-blog`**: 개발 학습 블로그 (Next.js / TypeScript / TailwindCSS / Vercel 배포)
+  - Vault 명세: `01_projects/01_dev-learning-blog/`
+  - 통합 소스 및 Vault: `C:\Users\kilak\Desktop\PJ_Harness\01_projects\01_dev-learning-blog\`
+  - 데모 구동: `http://localhost:3000`
 
 **핵심 도구:**
-- Obsidian Vault (`D:\ObsidianVault`) — 최종 문서 저장소
-- 이 하네스 시스템 (`D:\ObsidianVault\.harness_engineering\`) — AI 행동 기준
-- 공통 설정 허브 — AI별 전역 설정 연결점
+- Obsidian Vault (`C:\Users\kilak\Desktop\PJ_Harness`) — 최종 문서 & 소스 통합 저장소
+- 이 하네스 시스템 (`C:\Users\kilak\Desktop\PJ_Harness\.harness_engineering\`) — AI 행동 기준
+- 공통 설정 허브 — Gemini 전역 설정 연결점
 
 **성공 기준:**
-- 세 AI가 모두 동일한 파일명·frontmatter 규칙으로 Vault에 문서 생성
-- 각 AI의 work diary가 체계적으로 기록됨
+- Gemini AI가 동일한 파일명·frontmatter 규칙으로 Vault에 문서 생성
+- Gemini work diary가 체계적으로 기록됨
 - 세션 간 컨텍스트가 하네스를 통해 유지됨
 
 ---

@@ -14,10 +14,10 @@ tags:
   - "category/ai-governance/harness"
   - "category/ai-governance/harness/task"
 created_at: "2026-05-30"
-updated_at: "2026-06-05"
+updated_at: "2026-07-24"
 project: "harness"
 type: "spec"
-tool: "claude"
+tool: "gemini"
 status: "active"
 source_path: ""
 related:
@@ -55,7 +55,7 @@ Tags: #human/korean #human/decision #harness #quality #acceptance
 [ ] 3. AI-Workspace_knowledge-map-index.md가 있으면 먼저 확인
 [ ] 4. 현재 작업과 관련된 Vault 문서 검색 (Knowledge Map 후 RAG)
 [ ] 5. Work diary에서 이전 세션 재개 지점 확인
-[ ] 6. Claude Code memory에서 피드백·맥락 확인 (Claude 전용)
+[ ] 6. Gemini Work diary/메모리에서 피드백·맥락 확인
 [ ] 7. 작업 범위와 저장 위치 결정
 ```
 
@@ -177,7 +177,7 @@ Frontmatter
 [ ] 검증 결과 명시
 [ ] 참고한 Vault 문서 경로 나열
 [ ] 의미 있는 작업이면 work diary 업데이트
-[ ] Markdown 추가/수정 작업이면 `python D:\ObsidianVault\.rag\generate_index_map.py` 실행 결과 확인
+[ ] Markdown 추가/수정 작업 시 유효성 검증 완료 확인
 [ ] 인수인계 필요하면 session-continuity-protocol.md 형식으로 기록
 ```
 

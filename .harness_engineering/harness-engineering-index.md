@@ -13,10 +13,10 @@ tags:
   - "category/ai-governance/harness"
   - "category/ai-governance/harness/index"
 created_at: "2026-05-29"
-updated_at: "2026-05-30"
+updated_at: "2026-07-24"
 project: "harness"
 type: "index"
-tool: "codex"
+tool: "gemini"
 status: "active"
 source_path: ""
 related:
@@ -33,7 +33,7 @@ Tags: #human/korean #human/decision #obsidian-vault #harness
 
 ## TL;DR
 
-`.harness_engineering`는 Claude, Gemini, Codex가 공유하는 Vault 운영 규칙 묶음이다. 새 세션은 먼저 [[.harness_engineering/ai-master-constitution.md]]를 확인하고, 작업 유형에 맞는 세부 규칙으로 이동한다.
+`.harness_engineering`는 Gemini AI가 프로젝트를 수행하고 Vault를 운영하기 위한 규칙 묶음이다. 새 세션은 먼저 [[.harness_engineering/ai-master-constitution.md]]를 확인하고, 작업 유형에 맞는 세부 규칙으로 이동한다.
 
 
 ## 핵심 진입 순서
@@ -50,10 +50,10 @@ Tags: #human/korean #human/decision #obsidian-vault #harness
 |---|---|
 | [[.harness_engineering/ai-master-constitution.md]] | 최고 원칙, 보안·무결성 기준 (모든 설정보다 우선) |
 | [[.harness_engineering/project-mission-context.md]] | AI 워크스페이스, Core-Project 프로젝트 맥락 |
-| [[.harness_engineering/agent-role-definitions.md]] | 사용자·Claude·Gemini·Codex 역할 분담 |
+| [[.harness_engineering/agent-role-definitions.md]] | 사용자 및 Gemini 역할 정의 |
 | [[.harness_engineering/agent-decision-rules.md]] | 자율 결정과 에스컬레이션 기준 |
 | [[.harness_engineering/agent-memory-rules.md]] | 메모리·Work Diary 운영 규칙 |
-| [[.harness_engineering/agent-handoff-protocol.md]] | AI 간 인수인계 형식 |
+| [[.harness_engineering/agent-handoff-protocol.md]] | 세션 간 인수인계 형식 |
 | [[.harness_engineering/agent-prompt-standards.md]] | 프롬프트 구조와 응답 원칙 |
 | [[.harness_engineering/agent-security-policy.md]] | 보안 금지 항목과 외부 전송 기준 |
 | [[.harness_engineering/agent-workflow-diagram.md]] | 세션·협업·Vault 생명주기 흐름 |

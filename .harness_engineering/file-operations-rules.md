@@ -14,10 +14,10 @@ tags:
   - "category/ai-governance/harness"
   - "category/ai-governance/harness/spec"
 created_at: "2026-05-29"
-updated_at: "2026-07-04"
+updated_at: "2026-07-24"
 project: "harness"
 type: "spec"
-tool: "claude"
+tool: "gemini"
 status: "active"
 
 source_path: ""
@@ -87,7 +87,11 @@ PJ_Harness/
     ├── 00_inbox/            임시 보관, 분류 전 항목
     ├── .obsidian/01_projects/         프로젝트별 작업 문서
     │   └── <project-name>/  예: sample-project, ai-workspace
-    ├── 02_documents/        프로젝트 무관 일반 문서
+    ├── 02_documents/        프로젝트 무관 기술 스택별 지식 보관소
+    │   ├── csharp-notes/    C# & .NET 학습 노트 및 실무 솔루션 분석
+    │   ├── ai-agent-notes/  Gemini, Antigravity, 하네스 엔지니어링, 프롬프팅
+    │   ├── web-dev-notes/   Next.js, React, TypeScript, TailwindCSS, Vercel
+    │   └── python-notes/    Python, FastAPI, Pandas, 데이터 분석, RAG
     ├── 03_ai_notes/         AI 작업 기록
     │   └── work-logs/
     │       ├── claude/
@@ -101,7 +105,7 @@ PJ_Harness/
     └── 99_archive/          완료·비활성 문서
 ```
 
-**코드·실험 파일:** Vault가 아닌 `D:\01_Projects\` 또는 지정 작업 폴더에 저장.  
+**코드·실험 파일:** Vault 내 `01_projects\<project_id>\` 작업 폴더에 저장.  
 **최종 산출물 Markdown/PDF만** Vault에 저장.
 
 **외부 형식/시각화 열람 산출물:** 새로 생성하는 단독 HTML, PPT/PPTX, Google Slides, PDF, `.excalidraw.md`는 사용자 열람과 보관을 위해 Google Drive `AI_Workspace_Viewer`의 `HTML`, `PPT`, `Google_Slides`, `PDF_Exports`, `Excalidraw_MD` 폴더에 생성·업로드·연결한다. 단, 특정 프로젝트 폴더의 중요한 문서, 대시보드, 소스, 테스트 fixture, 빌드 산출물, 프로젝트 종속 `.excalidraw.md` 원본은 프로젝트 폴더 밖으로 이동하지 않는다. 프로젝트 종속 파일은 원본을 보존하고 필요 시 Drive Viewer Hub에 복사본 또는 링크만 둔다. 소속이 불명확하면 `[확인필요]`로 분류한다.
@@ -118,7 +122,7 @@ created_at: "YYYY-MM-DD"
 updated_at: "YYYY-MM-DD"
 project: "project-name"
 type: "spec"
-tool: "claude"
+tool: "gemini"
 status: "draft"
 visibility: "internal"
 source_path: ""
@@ -128,15 +132,19 @@ related:
 ```
 
 **type 허용값:** `readme` `plan` `spec` `log` `research` `troubleshoot` `meeting` `summary` `index` `archive` `handoff` `guide` `report` `checklist` `template` `note`  
-**tool 허용값:** `claude` `gemini` `chatgpt` `codex` `manual` `auto-generated`  
+**tool 허용값:** `gemini` `claude` `chatgpt` `codex` `manual` `auto-generated`  
 **status 허용값:** `draft` `active` `done` `archived`  
-**visibility 허용값:** `public` `internal` `pii` — Quartz 공개 사이트 발행 게이트. **미지정(기본값)은 `internal`로 간주한다.**
+**visibility 허용값:** `public` `internal` `pii` — Quartz 4.0 공개 사이트 발행 및 그래프 뷰 게이트. **미지정(기본값)은 `internal`로 간주한다.**
 
-| 값 | 의미 | 발행 |
+| 값 | 의미 | 발행 및 RAG 처리 |
 |------|------|------|
-| `public` | 공개 사이트로 발행 대상 | `draft: false`와 함께여야 발행. `agents-harness`처럼 큐레이션 리라이트로 나간다 |
-| `internal` | Vault 내부 전용 (기본값) | 절대 공개되지 않는다 |
-| `pii` | 개인정보·기밀 | 발행 절대 금지. `23_Core-Project` 기밀 파일 등 |
+| `public` | Quartz 4.0 공개 사이트로 발행 대상 | `draft: false`와 함께 Quartz Graph View 네트워크 노드로 공개 발행 |
+| `internal` | Vault 내부 전용 (기본값) | Vault 내부 및 RAG 지식 검색 전용. 절대 외부 웹으로 공개되지 않는다 |
+| `pii` | 개인정보·기밀 | 발행 및 외부 RAG 전송 절대 금지. `23_Core-Project` 기밀 파일 등 |
+
+> **Quartz 4.0 & RAG 최적화 규칙:**
+> 1. **그래프 뷰(Graph View) 연동:** 문서 간 관계가 명확한 경우 내부 링크(`[[filename]]`)를 촘촘히 연결하여 지식 그래프 네트워크를 강화한다.
+> 2. **RAG 임베딩 최적화:** 헤딩 구조(`#`, `##`, `###`)를 명확히 하고 1개 문서당 Context Budget(`12,000자` 이하)을 준수하여 Vector Chunking 및 Semantic Search 정합성을 극대화한다.
 
 > **게이트는 소스에서 강제한다.** 발행 시점 수동 판정이 아니라 이 필드가 진실의 원천이다. 발행 대장은 [[.obsidian/01_projects/geunseong-ai-hub/publish-map.md]].
 > **성격상 기계 생성물·데이터·로그(예: `agent-office`, `video-script-rag`, `03_ai_notes/work-logs`, `99_archive`)는 항상 `internal`이며 공개 승격 대상이 아니다.**
@@ -195,7 +203,7 @@ AI가 읽고 요약하고 검증할 수 있도록 Markdown과 코드 파일은 �
 
 ---
 
-## 8. 폴더 명명 규칙
+## 9. 폴더 명명 규칙
 
 ```
 ✅ 소문자, 숫자, 하이픈(-), 언더스코어(_)
@@ -205,6 +213,13 @@ AI가 읽고 요약하고 검증할 수 있도록 Markdown과 코드 파일은 �
 루트 폴더 고정 구조:
 `00_inbox` `.harness_engineering` `00_imported_from_d` `01_projects` `02_documents` `03_ai_notes` `04_attachments` `90_references` `99_archive`
 
+---
+
+## 10. 외부 노하우 및 학습 폴더 동기화 수칙
+
+- **C# 학습 노트 원본 디렉터리:** `C:\Users\kilak\Desktop\현우_md`
+- **블로그 & Vault 동기화 스크립트:** `python C:\Users\kilak\Desktop\PJ_Harness\scripts\sync_csharp_notes.py`
+- **동기화 수칙:**
 ---
 
 ## 9. Google Drive 동기화 및 백업 정책

@@ -13,10 +13,10 @@ tags:
   - "category/ai-governance/harness"
   - "category/ai-governance/harness/log"
 created_at: "2026-05-29"
-updated_at: "2026-06-05"
+updated_at: "2026-07-24"
 project: "harness"
 type: "log"
-tool: "codex"
+tool: "gemini"
 status: "active"
 source_path: ""
 related:
@@ -31,7 +31,39 @@ Tags: #human/korean #human/decision #harness #changelog
 
 ## TL;DR
 
-이 문서는 `.harness_engineering` 규칙 자체의 변경 이력을 기록한다. 세부 작업 로그는 각 AI work diary에 남기고, 하네스 규칙의 구조·정책 변경만 이 문서에 요약한다.
+이 문서는 `.harness_engineering` 규칙 자체의 변경 이력을 기록한다. 세부 작업 로그는 Gemini work diary에 남기고, 하네스 규칙의 구조·정책 변경만 이 문서에 요약한다.
+
+
+## 2026-07-24 하네스 전역 경로 표준화 (D: 드라이브 하드코딩 제거 및 C:\Users\kilak\Desktop\PJ_Harness 통합)
+
+- 실행 주체: Gemini (Antigravity Agent)
+- 변경 배경: 기존 외부 하네스 템플릿에 남아있던 `D:\ObsidianVault` 및 `D:\01_Projects` 하드코딩 경로로 인한 AI 오동작 방지.
+- 보완 내용:
+  - `.harness_engineering/` 내 모든 20개 규칙 문서의 예시 경로를 현재 사용자의 고유 루트인 `C:\Users\kilak\Desktop\PJ_Harness\` 및 상대 경로로 일괄 수정.
+  - 모든 프로젝트 소스 코드 및 Vault 문서를 최상위 루트 하위 폴더(`01_projects/<project_id>/`)로 통합 기준 일원화.
+
+
+## 2026-07-24 Quartz 4.0 그래프 뷰 연동 및 RAG 지식 검색 정합성 보완
+
+- 실행 주체: Gemini (Antigravity Agent)
+- 변경 배경: 사용자의 향후 Quartz 4.0 기반 Obsidian 그래프 뷰(Graph View) 웹 발행 및 RAG(Vector Search) 지식 검색 시스템 도입 로드맵 반영.
+- 보완 내용:
+  - [[.harness_engineering/file-operations-rules.md]]: `visibility: public / internal / pii` 게이트 정책 명확화.
+  - 내부 링크(`[[filename]]`)의 촘촘한 연결 규칙을 보완하여 Quartz Interactive Graph View 지식 노드 네트워크 강화.
+  - 헤딩 구조(`#`, `##`, `###`) 및 Context Budget(`12,000자` 이하) 준수를 강제하여 RAG Vector Chunking / Semantic Embedding 정합성 극대화.
+
+
+## 2026-07-24 Gemini 단일 모델 활용 체제 전면 전환
+
+- 실행 주체: Gemini (Antigravity Agent)
+- 변경 배경: 사용자의 Gemini 단일 모델 전용 활용 방침에 맞춰 다중 LLM(Claude/Gemini/Codex) 협업 세팅을 Gemini 단일 에이전트 운영 체제로 개정.
+- 변경 범위:
+  - `.harness_engineering/` 내 모든 20개 명세 문서의 `tool` frontmatter를 `gemini`로 전환.
+  - [[.harness_engineering/agent-role-definitions.md]]: Gemini를 기획, 리서치, 문서 작성, 코드 구현, 검증, Obsidian Vault 연동 및 하네스 관리를 총괄하는 단일 에이전트로 역할 재정의.
+  - [[.harness_engineering/agent-workflow-diagram.md]]: 세션 및 개발 워크플로우를 Gemini 단일 에이전트의 단계별(기획 → 설계 → 구현/테스트 → 검증 → 기록) 실행 구조로 전환.
+  - [[.harness_engineering/agent-handoff-protocol.md]] & [[.harness_engineering/session-continuity-protocol.md]]: 에이전트 간 위임 방식에서 Gemini의 세션 간 컨텍스트 전달 및 연속성 확보 프로토콜로 수정.
+  - [[.harness_engineering/agent-memory-rules.md]]: `GEMINI.md` 및 `03_ai_notes/work-logs/gemini/gemini-work-diary.md` 기준의 메모리 및 컨텍스트 관리로 단일화.
+  - [[.harness_engineering/ai-master-constitution.md]], [[.harness_engineering/project-mission-context.md]], [[.harness_engineering/harness-engineering-index.md]] 등 관련 문서의 표현을 Gemini 단일 모델 체제에 맞게 개정.
 
 
 ## 2026-05-29 하네스 엔지니어링 v1 생성

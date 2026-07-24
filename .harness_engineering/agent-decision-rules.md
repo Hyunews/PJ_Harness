@@ -12,10 +12,10 @@ tags:
   - "category/ai-governance/harness"
   - "category/ai-governance/harness/decision"
 created_at: "2026-05-29"
-updated_at: "2026-05-30"
+updated_at: "2026-07-24"
 project: "harness"
 type: "spec"
-tool: "claude"
+tool: "gemini"
 status: "active"
 
 source_path: ""
@@ -100,7 +100,7 @@ E. 작업 방향 불명확
 2순위: [[.harness_engineering/ai-master-constitution.md]] (보안·무결성)
 3순위: 이 하네스 파일들 (.harness_engineering/)
 4순위: Shared AI Settings Hub
-5순위: AI별 전역 설정 (%USERPROFILE%\.claude\CLAUDE.md 등)
+5순위: Gemini 전역 설정 (GEMINI.md 등)
 6순위: 프로젝트 로컬 설정
 7순위: Vault 기존 문서 관행
 ```
@@ -146,8 +146,8 @@ Core-Project 관련 개발 작업에서 언어·기술 선택 순서:
 ## 6. 파일 저장 위치 결정
 
 ```
-최종 문서 (Markdown, PDF) → D:\ObsidianVault\ (Vault 표준 위치)
-코드·실험·임시 실행물   → D:\01_Projects\ 또는 지정 작업 폴더
+최종 문서 (Markdown, PDF) → C:\Users\kilak\Desktop\PJ_Harness\ (Vault 표준 위치)
+코드·실험·프로젝트 소스   → C:\Users\kilak\Desktop\PJ_Harness\01_projects\ (통합 프로젝트 영역)
 코드에서 생성된 산출물 보고서 → Vault 표준 위치
 임시 파일              → 작업 완료 후 정리
 ```

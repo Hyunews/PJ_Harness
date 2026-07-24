@@ -13,10 +13,10 @@ tags:
   - "category/ai-governance/harness"
   - "category/ai-governance/harness/protocol"
 created_at: "2026-05-29"
-updated_at: "2026-06-05"
+updated_at: "2026-07-24"
 project: "harness"
 type: "spec"
-tool: "claude"
+tool: "gemini"
 status: "active"
 
 source_path: ""
@@ -43,7 +43,7 @@ AI가 작업을 시작부터 완료까지 처리하는 표준 절차.
 
 ```
 1. 현재 사용자 요청과 활성 시스템 지시 확인
-2. 전역 설정 파일 로드 (CLAUDE.md 등 — 자동)
+2. 전역 설정 파일 로드 (GEMINI.md 및 AGENTS.md 등 — 자동)
 3. Shared AI Settings Hub 확인
 4. 이 하네스(.harness_engineering/) 관련 파일 참조
 5. Vault에서 작업 관련 기존 문서 검색
@@ -167,12 +167,12 @@ Vault 검색 절차:
 
 의미 있는 작업이면 해당 AI work diary에 기록:
 ```
-D:\ObsidianVault\03_ai_notes\work-logs\<agent>\<work-diary>.md
+C:\Users\kilak\Desktop\PJ_Harness\03_ai_notes\work-logs\<agent>\<work-diary>.md
 ```
 
 ---
 
-## 도구 사용 우선순위 (Claude 기준)
+## 도구 사용 우선순위 (Gemini 기준)
 
 | 목적 | 1순위 | 2순위 | 금지 |
 |------|-------|-------|------|
