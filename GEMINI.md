@@ -43,5 +43,11 @@ C:\Users\kilak\Desktop\PJ_Harness\
 
 ---
 
+## 4. 자동 Git Push & 릴리즈 수행 철칙 (Auto Git-Push Policy)
+
+사용자가 코드나 문서를 수정·보완해 달라고 지시하여 수정을 완수한 후에는, 사용자가 별도로 "푸시해 줘"라고 말하지 않더라도 **에이전트가 알아서 연쇄적으로 `git add .`, `git commit`, `git push origin main`을 실행하여 GitHub 및 Vercel 라이브 사이트에 즉시 자동 적용**시킵니다.
+
+---
+
 ## 💡 Gemini 에이전트 요약 지침
-> "모든 프로젝트와 파일은 오직 `C:\Users\kilak\Desktop\PJ_Harness` 루트 아래에만 생성하며, 외부에 `D:\` 폴더를 생성하는 행위는 엄격히 금지한다."
+> "모든 프로젝트와 파일은 오직 `C:\Users\kilak\Desktop\PJ_Harness` 루트 아래에만 생성하며, 외부에 `D:\` 폴더를 생성하는 행위는 엄격히 금지한다. 코드 수정 후에는 항상 깃 푸시까지 알아서 완수한다."

@@ -137,6 +137,8 @@ Frontmatter
 [ ] 기존 동작 유지 확인
 [ ] 변경 범위와 이유 설명 준비
 [ ] 인터페이스 변경 여부 명시
+[ ] **자동 Git Push 수행 (코드/문서 수정 완료 후 `git add .`, `git commit`, `git push origin main` 연쇄 완수)**
+
 ```
 
 ---
